@@ -1,0 +1,6 @@
+id_livro,titulo,autor,editora,genero,ano_publicacao,isbn,preco,estoque
+1,"Dom Casmurro","Machado de Assis","Principis","Romance",2019,"9788594318749",24.90,15
+2,"O Cortiço","Aluísio Azevedo","Martin Claret","Realismo",2018,"9788572329594",29.50,8
+3,"Capitães da Areia","Jorge Amado","Companhia das Letras","Ficção",2008,"9788535914065",49.90,12
+4,"A Hora da Estrela","Clarice Lispector","Rocco","Romance",2017,"9788532530787",39.00,6
+5,"Vidas Secas","Graciliano Ramos","Record","Regionalismo",2019,"9788501116066",34.90,10
