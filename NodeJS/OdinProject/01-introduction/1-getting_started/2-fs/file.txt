@@ -1,0 +1,4 @@
+Hello world, my name is Pedro. 
+I'm testing fs on node.js, and I hope that I can use it.
+Now, I'm learning through Odin Project.
+I know how to write file with fs
